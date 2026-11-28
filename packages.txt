@@ -2,3 +2,4 @@ chaffed/luci-app-ispy
 chaffed/luci-app-modemhealth
 chaffed/GLINet_Config_Backup
 chaffed/luci-app-redbook
+chaffed/luci-app-commshub

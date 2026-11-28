@@ -42,6 +42,7 @@ if [ -z "$router" ]; then
 	say "  2) ISPy           luci-app-ispy          scheduled speed tests and a report"
 	say "  3) Modem Health   luci-app-modemhealth   cable modem signal and outages"
 	say "  4) Red Book       luci-app-redbook       the router's logs, kept on a USB drive"
+	say "  5) Comms Hub      luci-app-commshub      a neighborhood preparedness Wi-Fi (off until switched on)"
 	ask "Numbers separated by spaces, 'all', or Enter for none (just add the source): "
 	for n in $(printf '%s' "$REPLY" | tr ',' ' '); do
 		case "$n" in
@@ -49,8 +50,9 @@ if [ -z "$router" ]; then
 			2) apps="$apps luci-app-ispy" ;;
 			3) apps="$apps luci-app-modemhealth" ;;
 			4) apps="$apps luci-app-redbook" ;;
+			5) apps="$apps luci-app-commshub" ;;
 			all|a|ALL) apps="all" ;;
-			*) die "'$n' is not one of 1, 2, 3, 4 or all." ;;
+			*) die "'$n' is not one of 1, 2, 3, 4, 5 or all." ;;
 		esac
 	done
 fi
@@ -60,7 +62,7 @@ case "$router" in
 esac
 for a in $apps; do
 	case "$a" in
-		all|luci-app-autobackup|luci-app-ispy|luci-app-modemhealth|luci-app-redbook|autobackup|ispy|modemhealth|redbook) ;;
+		all|luci-app-autobackup|luci-app-ispy|luci-app-modemhealth|luci-app-redbook|luci-app-commshub|autobackup|ispy|modemhealth|redbook|commshub) ;;
 		*) die "unknown app '$a'." ;;
 	esac
 done

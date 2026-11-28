@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>chaffed's OpenWrt packages</title>
-<meta name="description" content="Apps for GL.iNet and OpenWrt routers: Auto Backup, ISPy, Modem Health and Red Book, from one signed package source.">
+<meta name="description" content="Apps for GL.iNet and OpenWrt routers: Auto Backup, ISPy, Modem Health, Red Book and Comms Hub, from one signed package source.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f6fdf'/%3E%3Cpath d='M9 19a7 7 0 0 1 14 0' stroke='white' stroke-width='2.6' fill='none' stroke-linecap='round'/%3E%3Ccircle cx='16' cy='19' r='2.4' fill='white'/%3E%3C/svg%3E">
 <style>
 :root {
@@ -134,6 +134,20 @@ dialog.lightbox .close:focus-visible { outline: 2px solid var(--accent); outline
 <div class="links"><code>luci-app-redbook</code> <a href="https://github.com/chaffed/luci-app-redbook">Read more</a></div>
 </div>
 </article>
+<article class="app">
+<img src="img/commshub.png" alt="Comms Hub's welcome page on a phone: a pixel-art picture of the neighborhood, &ldquo;Hey Neighbor&rdquo;, and what the network is for" loading="lazy">
+<div class="body">
+<h3>Comms Hub</h3>
+<p>Turns your router into a neighborhood preparedness hub: an open &ldquo;Hey Neighbor&rdquo; Wi-Fi for when phones and internet go down.</p>
+<ul>
+<li>A welcome page, an offline library (ready.gov) and a news page with weather alerts</li>
+<li>Emergency mode: filtered internet for texting, Wi-Fi calling and email, with fair shares and a daily data budget</li>
+<li>A Devices tab: who is connected and the data each one used</li>
+</ul>
+<p class="small muted">Off until you switch it on (that restarts the router's Wi-Fi for about a minute). Built for GL.iNet routers; tested on the GL-BE9300.</p>
+<div class="links"><code>luci-app-commshub</code> <a href="https://github.com/chaffed/luci-app-commshub">Read more</a></div>
+</div>
+</article>
 </div>
 
 <h2 id="add">Add the package source to your router</h2>
@@ -179,12 +193,12 @@ dialog.lightbox .close:focus-visible { outline: 2px solid var(--accent); outline
 <div class="cmd"><pre><code>printf 'untrusted comment: chaffed openwrt-packages\nRWTmV+HBz9fTbcglagPuNF948y+dkAtJXXWX1qXWQToq02XLmJmxW+wz\n' &gt; /etc/opkg/keys/e657e1c1cfd7d36d
 echo 'src/gz chaffed https://chaffed.github.io/openwrt-packages' &gt;&gt; /etc/opkg/customfeeds.conf
 opkg update
-opkg install luci-app-autobackup luci-app-ispy luci-app-modemhealth luci-app-redbook</code></pre></div>
+opkg install luci-app-autobackup luci-app-ispy luci-app-modemhealth luci-app-redbook luci-app-commshub</code></pre></div>
 </details>
 
 <h2 id="after">After that</h2>
 <ol class="steps">
-<li>Open the GL.iNet admin panel. Sign out and in again if the new apps aren't in the menu yet. Auto Backup is under <strong>System</strong>; ISPy, Modem Health and Red Book are under <strong>Applications</strong>.</li>
+<li>Open the GL.iNet admin panel. Sign out and in again if the new apps aren't in the menu yet. Auto Backup is under <strong>System</strong>; ISPy, Modem Health, Red Book and Comms Hub are under <strong>Applications</strong>.</li>
 <li>Updates arrive like any other package: <code>opkg update &amp;&amp; opkg upgrade luci-app-autobackup</code>, or LuCI's <strong>System → Software</strong>. A new release reaches this package source within six hours.</li>
 <li>To remove an app: <code>opkg remove luci-app-autobackup</code>. To remove the package source, delete its line from <code>/etc/opkg/customfeeds.conf</code> and the key file.</li>
 </ol>
