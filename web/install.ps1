@@ -32,7 +32,7 @@
     Write-Host "Which apps should be installed?"
     Write-Host "  1) Auto Backup    luci-app-autobackup    settings backups to a USB drive"
     Write-Host "  2) ISPy           luci-app-ispy          scheduled speed tests and a report"
-    Write-Host "  3) Modem Health   luci-app-modemhealth   cable modem signal and outages"
+    Write-Host "  3) Modem Health   luci-app-modemhealth   modem/gateway health and outages"
     Write-Host "  4) Red Book       luci-app-redbook       the router's logs, kept on a USB drive"
     Write-Host "  5) Comms Hub      luci-app-commshub      a neighborhood preparedness Wi-Fi (off until switched on)"
     $choice = Read-Host "Numbers separated by spaces, 'all', or Enter for none (just add the source)"

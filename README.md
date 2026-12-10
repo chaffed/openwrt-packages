@@ -8,7 +8,7 @@ five apps. Its web site, with the one-line setup, is
 |---|---|
 | [luci-app-autobackup](https://github.com/chaffed/GLINet_Config_Backup) | **Auto Backup**: saves the router's settings to a USB drive on a schedule (optionally encrypted) and restores them after checking they fit the router. |
 | [luci-app-ispy](https://github.com/chaffed/luci-app-ispy) | **ISPy**: scheduled internet speed tests, a dashboard, and a report comparing what your ISP delivers with what it advertises. |
-| [luci-app-modemhealth](https://github.com/chaffed/luci-app-modemhealth) | **Modem Health**: watches your cable modem (SURFboard S33/S34) or T-Mobile 5G gateway: signal levels, errors, dropouts and outages, with a report for your provider. |
+| [luci-app-modemhealth](https://github.com/chaffed/luci-app-modemhealth) | **Modem Health**: watches your cable modem (SURFboard S33/S34), AT&T gateway (BGW620/BGW320/BGW210) or T-Mobile 5G gateway: signal levels, errors, dropouts and outages, with a report for your provider. |
 | [luci-app-redbook](https://github.com/chaffed/luci-app-redbook) | **Red Book**: keeps the router's logs (system, kernel, restarts, health, and optionally DNS queries, firewall blocks and connections) on a USB drive or network folder, one compressed, checksummed file per log and day. |
 | [luci-app-commshub](https://github.com/chaffed/luci-app-commshub) | **Comms Hub**: a neighborhood preparedness hub. An open "Hey Neighbor" Wi-Fi with a welcome page, an offline library and a news page; in an emergency, filtered internet so neighbors can text, make Wi-Fi calls and email, with fair shares and a daily data budget. Off until you switch it on. Built for GL.iNet routers (tested on the GL-BE9300). |
 

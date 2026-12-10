@@ -40,7 +40,7 @@ if [ -z "$router" ]; then
 	say "Which apps should be installed?"
 	say "  1) Auto Backup    luci-app-autobackup    settings backups to a USB drive"
 	say "  2) ISPy           luci-app-ispy          scheduled speed tests and a report"
-	say "  3) Modem Health   luci-app-modemhealth   cable modem signal and outages"
+	say "  3) Modem Health   luci-app-modemhealth   modem/gateway health and outages"
 	say "  4) Red Book       luci-app-redbook       the router's logs, kept on a USB drive"
 	say "  5) Comms Hub      luci-app-commshub      a neighborhood preparedness Wi-Fi (off until switched on)"
 	ask "Numbers separated by spaces, 'all', or Enter for none (just add the source): "
